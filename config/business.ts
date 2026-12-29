@@ -28,7 +28,7 @@ const albertonSuburbs = [
 const mainServiceAreas = ['Alberton', ...albertonSuburbs] as const;
 
 const nearbyServiceAreas = ['Germiston', 'Dinwiddie', 'Elsburg', 'Bedfordview', 'Boksburg', 'Kensington', 'Primrose'] as const;
-const johannesburgSouthAreas = ['Mulbarton', 'Glenvista', 'Oakdene', 'Mondeor'] as const;
+const johannesburgSouthAreas = ['Eikenhof', 'Glenvista', 'Mulbarton', 'Oakdene', 'Mondeor'] as const;
 
 const widerServiceAreas = [
   'Sandton',
